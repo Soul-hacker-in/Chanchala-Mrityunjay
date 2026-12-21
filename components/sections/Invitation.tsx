@@ -31,10 +31,7 @@ export function Invitation() {
         {/* Invitation Copy */}
         <div className="relative z-10 flex flex-col items-center px-10 pt-28 pb-20 text-center">
           <Reveal delay={0.1}>
-            <p className="text-xs font-medium uppercase tracking-[0.3em] text-gold">
-              {wedding.greeting}
-            </p>
-            <p className="mt-4 text-[15.5px] leading-[1.7] text-ink/90">
+            <p className="text-[15.5px] leading-[1.7] text-ink/90">
               {wedding.blessing}
             </p>
           </Reveal>
