@@ -20,7 +20,7 @@ const cormorantGaramond = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://your-domain.vercel.app"),
+  metadataBase: new URL(process.env.URL || "https://your-site.netlify.app"),
   title: "Chanchala ♥ Mrityunjay | Wedding Invitation",
   description: "28 January 2027, Rewa",
   openGraph: {
