@@ -13,7 +13,7 @@ export const wedding = {
     "Dear Family and Friends,",
 
   bride: {
-    name: "Sou. Chanchala",
+    name: " Chanchala",
     displayName: "Chanchala",
     intro: "Our beloved daughter",
     grandparents:
@@ -22,7 +22,7 @@ export const wedding = {
     address: "A. P. Singh University Quarter No. H-29, Rewa (M.P.)",
   },
   groom: {
-    name: "Chi. Mrityunjay",
+    name: " Mrityunjay",
     displayName: "Mrityunjay",
     parents: "Son of Smt. Laxmi Devi and Shri Diwakar Kamti",
     address: "Resident of Faridabad, Haryana",
