@@ -73,18 +73,14 @@ export function Hero() {
         {/* Couple Names */}
         <Reveal delay={0.38} className="mt-7">
           <h1 className="flex flex-col items-center">
-            <span className="text-xs font-medium uppercase tracking-[0.3em] text-gold">
-              Sou.
-            </span>
+            
             <span className="font-script text-[3.45rem] leading-[1.08] text-maroon">
               {wedding.bride.displayName}
             </span>
             <span className="my-1.5 font-script text-[2.2rem] leading-none text-gold">
               &amp;
             </span>
-            <span className="text-xs font-medium uppercase tracking-[0.3em] text-gold">
-              Chi.
-            </span>
+            
             <span className="font-script text-[3.45rem] leading-[1.08] text-maroon">
               {wedding.groom.displayName}
             </span>

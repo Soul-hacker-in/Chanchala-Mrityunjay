@@ -8,16 +8,16 @@ export const wedding = {
     "Vakratunda Mahakaya, Suryakoti Samaprabha,",
     "Nirvighnam Kuru Me Deva, Sarva Karyeshu Sarvada.",
   ],
-  greeting: "Dear Family and Friends,",
+  // greeting: "Dear Family and Friends,",
   blessing:
-    "By the boundless grace of the Almighty and the blessings of our ancestors, a moment of joy has arrived in our family.",
+    "Dear Family and Friends,",
 
   bride: {
     name: "Sou. Chanchala",
     displayName: "Chanchala",
     intro: "Our beloved daughter",
     grandparents:
-      "Granddaughter of Late Smt. Girija Devi and Late Shri Kameshwar Kamat",
+      "Granddaughter of Late Girija Devi and Late Kameshwar Kamat",
     parents: "Daughter of Smt. Usha Kamat and Shri Ashok Kamat",
     address: "A. P. Singh University Quarter No. H-29, Rewa (M.P.)",
   },
@@ -76,7 +76,7 @@ export const wedding = {
   },
 
   family: [
-    { relation: "Uncle & Aunt", names: "Renu Kamat, Vijay Kamat" },
+    { relation: "Aunt & Uncle", names: "Renu Kamat, Vijay Kamat" },
     { relation: "Sister & Brother-in-law", names: "Payal Kamat, Rajeev Kamat" },
     {
       relation: "Brothers & Sisters",
