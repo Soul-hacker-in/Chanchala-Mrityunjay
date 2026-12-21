@@ -1,0 +1,39 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/
+.pnp.env
+
+# dependencies
+/node_modules
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+/.npm
+/tmp/
+
+# lint
+.eslintcache
+
+# env
+.env*
+!.env.local
+
+# vercel
+.vercel
+
+# tsconfig
+*.tsbuildinfo
+next-env.d.ts

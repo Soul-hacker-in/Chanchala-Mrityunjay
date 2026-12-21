@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --color-parchment: #f3e7d3;
+  --color-parchment-light: #faf3e6;
+  --color-maroon: #6e1423;
+  --color-maroon-deep: #520e19;
+  --color-ink: #3b2a20;
+  --color-gold: #b08d57;
+  --color-gold-light: #d6b87c;
+  --font-script: var(--font-great-vibes), "Great Vibes", cursive;
+  --font-serif: var(--font-cormorant-garamond), "Cormorant Garamond", Georgia, serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-parchment);
+    color: var(--color-ink);
+    font-family: var(--font-serif);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--color-parchment);
+    background-image:
+      radial-gradient(ellipse at 50% 0%, rgba(255, 250, 240, 0.55) 0%, transparent 65%),
+      url("/art/paper.webp");
+    background-repeat: no-repeat, repeat;
+    background-size: 100% 100%, 420px 420px;
+    color: var(--color-ink);
+    min-height: 100svh;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: rgba(110, 20, 35, 0.16);
+    color: var(--color-maroon);
+  }
+}
+
+.parchment-column {
+  position: relative;
+  width: 100%;
+  max-width: 28rem; /* 448px = max-w-md */
+  margin-inline: auto;
+  overflow-x: clip;
+}
+
+@media (min-width: 640px) {
+  .parchment-column {
+    box-shadow:
+      0 0 0 1px rgba(176, 141, 87, 0.24),
+      0 24px 80px rgba(59, 42, 32, 0.16);
+    background-color: rgba(243, 231, 211, 0.45);
+  }
+}
+
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(176, 141, 87, 0.45) 20%,
+    rgba(176, 141, 87, 0.9) 50%,
+    rgba(176, 141, 87, 0.45) 80%,
+    transparent 100%
+  );
+}
+
+@keyframes sparkle-float {
+  0%,
+  100% {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0) scale(0.6);
+  }
+  45%,
+  60% {
+    opacity: var(--sparkle-peak, 0.72);
+    transform: translate3d(0, -10px, 0) scale(1);
+  }
+}
+
+.sparkle-dot {
+  animation: sparkle-float var(--sparkle-duration, 4.6s) ease-in-out infinite;
+  animation-delay: var(--sparkle-delay, 0s);
+  will-change: transform, opacity;
+}
+
+@keyframes lamp-sway {
+  0%,
+  100% {
+    transform: rotate(-1.4deg);
+  }
+  50% {
+    transform: rotate(1.4deg);
+  }
+}
+
+.lamp-sway {
+  transform-origin: 50% 0%;
+  animation: lamp-sway 5.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sparkle-dot,
+  .lamp-sway {
+    animation: none;
+  }
+
+  .sparkle-dot {
+    opacity: 0.35;
+  }
+}
